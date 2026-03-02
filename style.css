@@ -1,0 +1,320 @@
+/* *************************************** */
+/* Universal styles                        */  
+/* *************************************** */
+body{
+    margin: 0;
+  }
+
+  p{
+    line-height: 190%;
+  }
+
+  a{
+    text-decoration: none;
+    color: #11112b;
+  }
+
+/* *************************************** */
+/* Menu                                    */
+/* *************************************** */
+
+  #menu{
+    background-color: #191949;
+    height: 50px;
+    width: 100%;
+  }
+
+  #menu ul{
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    text-align: center;
+  }
+
+  #menu li{
+    display: inline-block;
+       }
+
+  #menu a{
+    letter-spacing: 33%;
+    text-decoration: none;
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 50px;
+    color: white;
+    padding: 0 60px; /*Short for top and bottom 0 and left and right 60*/
+    border: none;
+    display: block;
+  }
+
+ #menu a:hover{
+background-color: #11112b;
+color: #c24848;
+  }
+
+/* *************************************** */
+/* Header-Done                             */
+/* *************************************** */
+
+#header{
+    padding: 10px 0 10px 0; /*padding top ,right ,bottom and left (clockwise)*/
+    background-color: #11112b;
+    text-align: center;
+    max-height: 230px;    
+}
+
+#header h1{
+    letter-spacing: 0.1em;/*different measure you use in stylesheets*/
+    font-size: 45px;
+    color: white;
+    padding-right: 30px;     
+    }
+
+#header p{
+    letter-spacing: 0.1em;
+    font-size: 20px;
+    color: #c24848;
+    padding-right: 30px;    
+ }
+
+ #header img{
+    height: 80px; 
+    width: 160px;
+    padding-right: 30px;     
+ }
+
+/* *************************************** */
+/* Banner                                  */
+/* *************************************** */
+
+#banner{
+    height: 300px;
+}
+
+#banner img{
+    width: 100%;
+    height: 400px;
+}
+
+/* *************************************** */
+/* Page                                    */
+/* *************************************** */
+
+#page{
+  min-height: 300px;
+  padding: 20px;
+}
+
+#page h2{
+  margin-bottom: 85px;
+ text-transform: uppercase;
+ font-weight: 400;
+ font-size: 18px;
+ color: #11112b;
+}
+
+
+/*Content*/
+#content{
+  float: left;
+  width: 70%;
+  margin-top: 70px;
+  color: #11112b;
+ }
+
+ #content h2{
+ font-weight: 600px;
+ text-align: center;
+ font-weight: 900;
+ padding-top: 10px;
+ margin-bottom: 15px;
+ color: #11112b;
+ }
+
+#content p{
+ color: #11112b;
+ text-align: center;
+ padding-top: 0;
+ margin: 0;
+ }
+
+
+/*Sidebar*/
+#sidebar{
+  float: right;
+  width: 25%;  
+  margin-top: 70px;
+ }
+
+ #sidebar h2{
+ font-weight: 600px;
+ text-align: left;
+ font-weight: 900;
+ padding-top: 10px;
+ margin-bottom: 15px;
+ color: #11112b;
+ }
+
+/* Lists */
+
+ul.styled{
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+  color: #11112b;
+}
+
+ul.styled li{
+  border-bottom: solid 1px #e5e5e5;
+  padding: 10px 0px;
+  }
+
+
+/*Sidebargallery*/
+
+  #sidebargallery{
+  float: right;
+  width: 20%;  
+  margin-top: 10px;
+ 
+ }
+
+ #sidebargallery h2{
+ font-weight: 600px;
+ padding-top: 10px;
+ padding-right: 20px;
+ margin-bottom: 10px;
+ color: #11112b;
+ }
+
+/* Lists */
+ul.styled{
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+  color: #11112b;
+}
+
+ul.styled li{
+  border-bottom: solid 1px #e5e5e5;
+  padding: 10px 0px;
+  }
+
+
+/* *************************************** */
+/* Footer                                  */
+/* *************************************** */
+
+#footer{
+
+  height: 250px;
+  background-color: #11112b;
+margin-top: 5px;
+  padding-top: 25px;
+  padding-left: 22px;
+  clear: both;
+}
+
+#footer h2{
+  font-size: 18px;
+  font-weight: 400; /* no px on font-weight */
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+#footer p{
+  color: #adadad;
+}
+
+#footer a{
+  color: #adadad;
+}
+
+#box1{
+  float: left;
+  width: 30%;
+  padding-right: 25px;
+}
+
+#box2{
+  float: left;
+  width: 30%;
+  padding-right: 25px;
+}
+
+#box3{
+  float: right;
+  width: 30%;
+  padding-right: 25px;
+}
+
+  #box3 img{
+  padding: 5px;
+  height: 30px;
+}
+
+
+
+/* *************************************** */
+/* Copyright                               */
+/* *************************************** */
+
+#copyright{
+  width: 100%;
+  height: 55px;
+  text-align: center;
+  background-color: #191949;
+  padding: 10px 0 10px 0;
+ clear: both;
+ }
+
+#copyright p{
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+
+/* *************************************** */
+/* Gallery                                 */
+/* *************************************** */
+
+#gallery img{
+  width:120px;
+	margin:12px;
+	-moz-transition: -moz-transform 0.5s ease-in;
+	-webkit-transition: -webkit-transform 0.5s ease-in;
+	-o-transition: -o-transform 0.5s ease-in;
+  
+}
+
+#gallery img:hover{
+	-moz-transform: scale(3);
+	-webkit-transform: scale(3);
+	-o-transform: scale(3);
+ }
+
+#gallery{
+  float: left;
+  width: 70%;
+ padding-left: 10px;
+}
+
+h2:target {
+  background-color: #c24848;
+  padding: 5px;
+}
+
+/* *************************************** */
+/* Form                                    */
+/* *************************************** */
+
+form {
+  border-radius: 5px;
+  background-color: #f2f2f2;
+  padding: 20px;
+  font-weight: 900;
+}
